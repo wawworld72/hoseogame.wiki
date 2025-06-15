@@ -1,5 +1,3 @@
-Welcome to the hoseogame wiki!
-
 교육과정 졸업작품
 
 동아리
